@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fuerza Táctica - Equipamiento táctico de alta calidad">
+    <title>Fuerza Tactica - Equipamiento Táctico</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="contenedor">
+    <!-- Sidebar/Navegación -->
+    <aside class="aside">
+      <header class="aside__header">
+        <h1 class="aside__titulo">Fuerza Tactica</h1>
+      </header>
+      
+      <nav class="nav">
+        <ul class="nav__lista">
+          <li class="nav__item">
+            <button class="boton-categoria activo" data-categoria="todos">
+              <i class="bi bi-arrow-right-square-fill"></i>Todos los Productos
+            </button>
+          </li>
+          <li class="nav__item">
+            <button class="boton-categoria" data-categoria="botas">
+              <i class="bi bi-arrow-right-square"></i>Botas Tacticas
+            </button>
+          </li>
+          <li class="nav__item">
+            <button class="boton-categoria" data-categoria="uniformes">
+              <i class="bi bi-arrow-right-square"></i>Uniformes Tacticos
+            </button>
+          </li>
+          <li class="nav__item">
+            <button class="boton-categoria" data-categoria="chalecos">
+              <i class="bi bi-arrow-right-square"></i>Chalecos Tacticos
+            </button>
+          </li>
+          <li class="nav__item">
+            <button class="boton-categoria" data-categoria="sombreros">
+              <i class="bi bi-arrow-right-square"></i>Sombreros Tacticos
+            </button>
+          </li>
+          <li class="nav__item">
+            <a class="boton-carrito" href="./carrito.html">
+              <i class="bi bi-cart-fill"></i>Carrito 
+              <span class="carrito-contador">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      
+      <footer class="aside__footer">
+        <p class="footer">© 2025 Fuerza Tactica</p>
+      </footer>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="main">
+      <header class="main__header">
+        <h2 class="titulo-principal" id="titulo-categoria">Todos los Productos</h2>
+        <div class="buscador">
+          <input type="text" class="buscador__input" placeholder="Buscar productos...">
+          <button class="buscador__boton"><i class="bi bi-search"></i></button>
+        </div>
+      </header>
+      
+      <div id="contenedor-productos" class="contenedor-productos">
+        <!-- Los productos se cargarán dinámicamente con JavaScript -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal del Carrito -->
+  <div id="modal-carrito" class="modal">
+    <div class="modal__contenido">
+      <span class="modal__cerrar">&times;</span>
+      <h3>Tu Carrito</h3>
+      <div id="carrito-items" class="carrito-items"></div>
+      <div class="carrito-total">
+        <p>Total: <span id="carrito-total">0</span> bs</p>
+        <button class="boton-comprar">Finalizar Compra</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/apps.js"></script>
+</body>
+</html>
